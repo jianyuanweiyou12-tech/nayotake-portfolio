@@ -1,2 +1,2 @@
 # nayotake-portfolio
-NAYOTAKE Illustration Portfolio
+嫋竹　Illustration Portfolio
