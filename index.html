@@ -124,6 +124,11 @@ img{display:block;max-width:100%}
 .info-card.dark{background:var(--ink);color:white}
 .info-card h3{font:900 11px var(--serif);letter-spacing:.16em;margin:0 0 12px}
 .info-card p{font-size:11px;margin:0}
+.payment-label{margin:0 0 10px!important;font-size:11px!important;color:inherit;opacity:.8}
+.payment-link{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;max-width:280px;box-sizing:border-box;padding:12px 16px;border-radius:6px;background:var(--mint);color:var(--ink);font-size:13px;font-weight:900;text-decoration:none;border:1px solid #ffffff55;transition:transform .2s,background .2s,box-shadow .2s}
+.payment-link:hover{transform:translateY(-2px);background:#e6f2e5;box-shadow:0 5px 14px #0002}
+.payment-link-arrow{font-size:18px;line-height:1}
+.payment-bank{margin-top:12px!important;color:inherit;opacity:.9}
 .accordion{border-top:1px solid var(--line)}
 .accordion details{border-bottom:1px solid var(--line)}
 .accordion summary{list-style:none;cursor:pointer;padding:19px 4px;font-weight:900;font-size:13px;display:flex;justify-content:space-between;align-items:center}
@@ -272,7 +277,11 @@ footer{padding:25px 5vw;display:flex;justify-content:space-between;gap:20px;font
   </div>
   <div class="info-grid">
    <div class="info-card reveal"><h3>DATA DELIVERY</h3><p>JPEG・PNG・PSDなど、ご希望の形式で納品可能です。PSDはレイヤー分けした状態にも対応。透過・レイヤー分けもご相談ください。</p></div>
-   <div class="info-card dark reveal"><h3>PAYMENT</h3><p>推奨：<a href="https://azkari.jp/" target="_blank" rel="noopener noreferrer">アズカリ（アプリ）</a><br>銀行振込</p></div>
+   <div class="info-card dark reveal"><h3>PAYMENT</h3><p class="payment-label">推奨のお支払い方法</p>
+    <a class="payment-link" href="https://azkari.jp/" target="_blank" rel="noopener noreferrer">
+     <span>アズカリ公式サイト</span><span class="payment-link-arrow" aria-hidden="true">↗</span>
+    </a>
+    <p class="payment-bank">銀行振込にも対応しています。</p></div>
   </div>
   <p style="font-size:11px;color:var(--muted);margin-top:20px">制作環境：CLIP STUDIO PAINT　／　完成時間・納期はご依頼内容や制作状況に応じて個別にご案内します。</p>
  </div>
